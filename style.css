@@ -1,0 +1,85 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.custom-nav {
+    background-color: #fd0d91; 
+}
+
+.custom-nav .nav-link {
+    color: #1d2b45 !important;  /* bleu marine foncé */
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+}
+
+.custom-nav .nav-link:hover {
+    color: #0a1527 !important; /* encore plus foncé au hover */
+}
+
+/* Style global */
+body {
+    background: #ffffff;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #130f2c;
+}
+
+/* Image */
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fd0d91;
+    margin-top: 15px;
+}
+
+/* Titres des sections */
+.section-title {
+    font-size: 22px;
+    font-weight: 500;
+    color: #1d2b45;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #fd0d91;
+    width: fit-content;
+}
+
+/* Cartes */
+.card {
+    border-radius: 14px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    background: #fd0d91;
+    color: #0a1527 !important;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Compétences (skills) */
+.skill-bar {
+    height: 10px;
+    background: #e4e1e1;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.skill-level {
+    height: 100%;
+    width: 0;
+    background: #fd0d91 !important;
+    border-radius: 10px;
+    transition: width 1s ease-in-out;
+}
